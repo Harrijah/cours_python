@@ -15,7 +15,7 @@ import math
 # ========================
 # CONFIGURATION API
 # ========================
-API_KEY = 'AIzaSyD_r5aMMJs15TMEVZn_rNOHxUXmQ7MS9_M'
+API_KEY = ''
 
 # Configuration pour l'enrichissement
 from config import (
